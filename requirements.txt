@@ -1,0 +1,4 @@
+Flask
+Flask-SQLAlchemy  # Ma'lumotlar bazasi bilan ishlash uchun
+psycopg2-binary   # PostgreSQL drayveri
+gunicorn          # Serverni ishga tushirish uchun
